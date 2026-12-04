@@ -1,4 +1,4 @@
-# 06. VIDEOS EDUCATIVOS – NUTRISALUD
+# 06. VIDEOS EDUCATIVOS – Habitos Alimenticios
 
 ## 1. Alimentación saludable
 [Ver video](https://www.youtube.com/watch?v=Wr0_wULJnBE)
